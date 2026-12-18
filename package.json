@@ -1,0 +1,18 @@
+{
+  "name": "rewati",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rewati Inventory Platform (Express API + React/Vite frontend)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "npm --prefix backend install && npm --prefix frontend install --include=dev",
+    "build": "npm --prefix frontend run build",
+    "start": "node backend/src/server.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "db:indexes": "npm --prefix backend run db:indexes",
+    "seed": "npm --prefix backend run seed"
+  }
+}
