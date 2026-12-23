@@ -34,7 +34,7 @@ const BASE_FIELDS = [
   { key: 'max_weight', label: 'Reel Weight (kg)', type: 'number', required: true },
   { key: 'rate_per_kg', label: 'Rate / KG (₹)', type: 'number', required: false },
   { key: 'gsm', label: 'GSM', type: 'number', required: true },
-  { key: 'size', label: 'Size / Width (cm)', type: 'number', required: true },
+  { key: 'size', label: 'Size / Width (in)', type: 'number', required: true },
   { key: 'bf', label: 'Bursting Factor (BF)', type: 'text', required: true },
   { key: 'purchase_date', label: 'Purchase Date', type: 'date', required: false },
 ];
@@ -255,7 +255,7 @@ const buildRowFromExcel = (raw, fieldDefs, fallback) => {
   }
   row.gsm = Number(foundGsm);
 
-  let foundSize = toNumberOrBlank(getCell(raw, ['size', 'width', 'sizecm', 'widthcm', 'sizewidth', 'sizewidthcm', 'size / width', 'size (cm)', 'size(cm)']));
+  let foundSize = toNumberOrBlank(getCell(raw, ['size', 'width', 'sizein', 'widthin', 'sizewidth', 'sizewidthin', 'size / width', 'size (in)', 'size(in)', 'size (inches)', 'size(inches)', 'inches', 'sizecm', 'widthcm', 'sizewidthcm', 'size (cm)', 'size(cm)']));
   if (foundSize === '-' || foundSize === '' || isNaN(Number(foundSize)) || Number(foundSize) <= 0) {
     foundSize = fallback?.size || 100;
   }
@@ -1212,7 +1212,7 @@ export default function CreateReelPage() {
                     mc.quality ? `Quality: ${mc.quality}` : null,
                     mc.bf ? `BF: ${mc.bf}` : null,
                     mc.gsm ? `GSM: ${mc.gsm}` : null,
-                    mc.size ? `Size: ${mc.size} cm` : null,
+                    mc.size ? `Size: ${mc.size} in` : null,
                   ].filter(Boolean).join(', ');
                   return (
                     <option key={mc.master_code_id || mc.id} value={mc.master_code_id || mc.id}>
@@ -1424,7 +1424,7 @@ export default function CreateReelPage() {
                             mc.quality ? `Q: ${mc.quality}` : null,
                             mc.bf ? `BF: ${mc.bf}` : null,
                             mc.gsm ? `GSM: ${mc.gsm}` : null,
-                            mc.size ? `${mc.size} cm` : null,
+                            mc.size ? `${mc.size} in` : null,
                           ].filter(Boolean).join(', ');
                           return (
                             <option key={mc.master_code_id || mc.id} value={mc.master_code_id || mc.id}>

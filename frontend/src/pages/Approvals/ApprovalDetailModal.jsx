@@ -210,7 +210,7 @@ export default function ApprovalDetailModal({
               </div>
               <div>
                 <span className="text-slate-500 dark:text-slate-400">BF / Size:</span>
-                <p className="font-semibold text-slate-800 dark:text-slate-200 mt-0.5">{bf} BF / {size}</p>
+                <p className="font-semibold text-slate-800 dark:text-slate-200 mt-0.5">{bf} BF / {size ? `${size} in` : 'N/A'}</p>
               </div>
               <div className="col-span-2">
                 <span className="text-slate-500 dark:text-slate-400 flex items-center gap-1">

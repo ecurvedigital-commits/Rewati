@@ -278,7 +278,7 @@ export default function CustomFieldsPage() {
                           {reel.quality}
                         </div>
                         <div className="text-xs text-slate-500">
-                          {reel.gsm} GSM • {reel.bf} BF • {reel.size} cm
+                          {reel.gsm} GSM • {reel.bf} BF • {reel.size} in
                         </div>
                       </td>
 
@@ -437,7 +437,7 @@ export default function CustomFieldsPage() {
                     <span className="text-[10px] text-indigo-600 font-bold uppercase tracking-wider">Step 3: Selected Reel Details</span>
                     <p className="text-lg font-bold text-indigo-950 dark:text-indigo-200">Reel #{selectedReel.reel_no}</p>
                     <p className="text-xs text-indigo-800 dark:text-indigo-300">
-                      {selectedReel.quality} ({selectedReel.gsm} GSM • {selectedReel.bf} BF • {selectedReel.size} cm)
+                      {selectedReel.quality} ({selectedReel.gsm} GSM • {selectedReel.bf} BF • {selectedReel.size} in)
                     </p>
                     <p className="text-[11px] text-indigo-600 font-semibold mt-0.5">
                       {/* Supplier: {selectedReel.supplier_name || 'N/A'} · */} Balance: {formatWeight(selectedReel.current_weight ?? selectedReel.previous_weight ?? selectedReel.max_weight)}

@@ -199,7 +199,7 @@ export const MasterCodeListPage = () => {
                   <th className="py-3.5 px-4">Quality</th>
                   <th className="py-3.5 px-4">GSM</th>
                   <th className="py-3.5 px-4">BF</th>
-                  <th className="py-3.5 px-4">Size (cm)</th>
+                  <th className="py-3.5 px-4">Size (in)</th>
                   <th className="py-3.5 px-4">Status</th>
                   {isRoleSupervisor && <th className="py-3.5 px-4 text-right">Actions</th>}
                 </tr>
@@ -223,7 +223,7 @@ export const MasterCodeListPage = () => {
                     <td className="py-3.5 px-4 font-bold">{item.quality || '-'}</td>
                     <td className="py-3.5 px-4 font-mono">{item.gsm ? `${item.gsm} GSM` : '-'}</td>
                     <td className="py-3.5 px-4 font-mono">{item.bf ? `${item.bf} BF` : '-'}</td>
-                    <td className="py-3.5 px-4 font-mono">{item.size ? `${item.size} cm` : '-'}</td>
+                    <td className="py-3.5 px-4 font-mono">{item.size ? `${item.size} in` : '-'}</td>
                     <td className="py-3.5 px-4">
                       {item.status === 'ACTIVE' ? (
                         <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-green-50 text-green-700 border border-green-200">
@@ -357,11 +357,11 @@ export const MasterCodeListPage = () => {
                   />
                 </div>
                 <div>
-                  <label className={labelClass}>Size</label>
+                  <label className={labelClass}>Size (in)</label>
                   <input
                     type="text"
                     className={inputClass}
-                    placeholder="e.g. 100, 110 or custom"
+                    placeholder="e.g. 36, 40 or custom"
                     value={formData.size}
                     onChange={(e) => setFormData({ ...formData, size: e.target.value })}
                   />

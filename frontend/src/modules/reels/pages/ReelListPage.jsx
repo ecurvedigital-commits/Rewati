@@ -47,7 +47,7 @@ const BASE_FIELDS = [
   { key: 'paper_quality', label: 'Paper Quality', apiKey: 'quality' },
   { key: 'gsm', label: 'GSM', apiKey: 'gsm' },
   { key: 'bf', label: 'Bursting Factor (BF)', apiKey: 'bf' },
-  { key: 'width_mm', label: 'Size / Width (cm)', apiKey: 'size' },
+  { key: 'width_mm', label: 'Size / Width (in)', apiKey: 'size' },
   { key: 'consumption', label: 'Consumed / Usage Status', apiKey: 'consumption' },
   { key: 'status', label: 'Reel Status', apiKey: 'status' },
   { key: 'activity_status', label: 'Active / Inactive', apiKey: 'activity_filter' },
@@ -491,7 +491,7 @@ export default function ReelListPage() {
           reel.quality || reel.paper_quality || '',
           reel.gsm ? `${reel.gsm} GSM` : '',
           reel.bf ? formatBfDisplay(reel.bf) : '',
-          (reel.size || reel.width_mm) ? `${reel.size || reel.width_mm} cm` : '',
+          (reel.size || reel.width_mm) ? `${reel.size || reel.width_mm} in` : '',
         ].filter(Boolean).join(' | ');
 
         const masterCodeText = formatMasterCodeBadge(reel.master_code || reel.master_code_id, reel, masterCodeMap);
@@ -668,7 +668,7 @@ export default function ReelListPage() {
           'Quality': reel.quality || reel.paper_quality || '',
           'GSM': reel.gsm ?? '',
           'BF': reel.bf ? String(reel.bf) : '',
-          'Size (cm)': reel.size || reel.width_mm || '',
+          'Size (in)': reel.size || reel.width_mm || '',
           'Master Code': formatMasterCodeBadge(reel.master_code || reel.master_code_id, reel, masterCodeMap),
           'Supplier Name': reel.supplier_name || reel.supplier || '',
           'Mill Name': reel.mill_name || '',
@@ -991,7 +991,7 @@ export default function ReelListPage() {
                 <option value="quality">Paper Quality</option>
                 <option value="gsm">GSM</option>
                 <option value="bf">Bursting Factor (BF)</option>
-                <option value="size">Size / Width (cm)</option>
+                <option value="size">Size / Width (in)</option>
                 <option value="weight">Stock Weight (kg)</option>
                 <option value="consumed">Consumed Weight (kg)</option>
                 <option value="supplier">Supplier Name</option>
@@ -1490,7 +1490,7 @@ export default function ReelListPage() {
                             {reel.quality || reel.paper_quality}
                           </div>
                           <div className="mt-0.5 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                            {reel.gsm} GSM • {formatBfDisplay(reel.bf)} • {reel.size || reel.width_mm} cm
+                            {reel.gsm} GSM • {formatBfDisplay(reel.bf)} • {reel.size || reel.width_mm} in
                           </div>
                         </td>
 

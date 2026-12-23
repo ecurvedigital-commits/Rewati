@@ -835,7 +835,7 @@ export default function ApprovalsPage() {
                       <span className="font-bold text-gray-400 uppercase text-[10px]">Current Snapshot</span>
                       <p>Balance Weight: <strong>{formatWeight(snapshot.previous_weight)}</strong></p>
                       <p>Master Code: <strong>{snapshot.master_code || 'None'}</strong></p>
-                      <p>Specs: {snapshot.quality} • {snapshot.gsm}GSM • {snapshot.size}cm • BF {snapshot.bf}</p>
+                      <p>Specs: {snapshot.quality} • {snapshot.gsm}GSM • {snapshot.size}in • BF {snapshot.bf}</p>
                     </div>
 
                     <div className="p-3 bg-amber-50/70 dark:bg-amber-950/30 rounded-xl border border-amber-200 dark:border-amber-900/60 space-y-1">
@@ -847,7 +847,7 @@ export default function ApprovalsPage() {
                         <p className="text-indigo-700 dark:text-indigo-300 font-bold">New Master Code: {reqChanges.master_code_name}</p>
                       )}
                       {(reqChanges.gsm || reqChanges.size || reqChanges.bf || reqChanges.quality) && (
-                        <p className="font-bold">Specs: {reqChanges.quality || snapshot.quality} • {reqChanges.gsm || snapshot.gsm}GSM • {reqChanges.size || snapshot.size}cm • BF {reqChanges.bf || snapshot.bf}</p>
+                        <p className="font-bold">Specs: {reqChanges.quality || snapshot.quality} • {reqChanges.gsm || snapshot.gsm}GSM • {reqChanges.size || snapshot.size}in • BF {reqChanges.bf || snapshot.bf}</p>
                       )}
                       {reqChanges.reel_no && (
                         <p className="font-bold">New Reel #: #{reqChanges.reel_no}</p>

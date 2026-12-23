@@ -135,7 +135,7 @@ export const MasterCodeDetailPage = () => {
               {masterCode.quality ? masterCode.quality.toUpperCase() : 'Flexible'} Quality
             </p>
             <p className="text-xs text-gray-500 dark:text-slate-400">
-              {masterCode.gsm ? `${masterCode.gsm} GSM` : 'Flex GSM'} • {masterCode.bf ? `${masterCode.bf} BF` : 'Flex BF'} • {masterCode.size ? `${masterCode.size} cm` : 'Flex Size'}
+              {masterCode.gsm ? `${masterCode.gsm} GSM` : 'Flex GSM'} • {masterCode.bf ? `${masterCode.bf} BF` : 'Flex BF'} • {masterCode.size ? `${masterCode.size} in` : 'Flex Size'}
             </p>
           </div>
         </div>
@@ -245,7 +245,7 @@ export const MasterCodeDetailPage = () => {
                       <td className="px-6 py-4 font-medium">
                         <span className="font-bold text-gray-900 dark:text-white">{reel.quality}</span>
                         <span className="text-gray-500 dark:text-slate-400 ml-1">
-                          ({reel.gsm} GSM · {reel.bf} BF · {reel.size} cm)
+                          ({reel.gsm} GSM · {reel.bf} BF · {reel.size} in)
                         </span>
                       </td>
                       {/* <td className="px-6 py-4">{reel.supplier_name || 'N/A'}</td> */}

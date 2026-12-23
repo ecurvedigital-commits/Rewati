@@ -614,7 +614,7 @@ export default function ComposeMessagePage() {
                           )}
                         </div>
                         <p className="text-[11px] text-gray-600 dark:text-gray-400 truncate">
-                          {r.quality || 'VK'} • {r.gsm}GSM • {r.size}cm • BF {r.bf}
+                          {r.quality || 'VK'} • {r.gsm}GSM • {r.size}in • BF {r.bf}
                         </p>
                         <p className="text-[10px] text-gray-500">
                           Balance: <strong>{formatWeight(r.previous_weight ?? r.current_weight)}</strong>
@@ -717,7 +717,7 @@ export default function ComposeMessagePage() {
                                 </span>
                               )}
                               <span className="text-xs text-gray-600 dark:text-gray-400 font-medium">
-                                {r.quality} • {r.gsm}GSM • {r.size}cm • BF {r.bf}
+                                {r.quality} • {r.gsm}GSM • {r.size}in • BF {r.bf}
                               </span>
                             </div>
                             <div className="text-xs text-gray-500 flex items-center gap-2">
@@ -797,7 +797,7 @@ export default function ComposeMessagePage() {
                               </span>
                             )}
                             <span className="text-[11px] text-gray-500">
-                              {r.quality} • {r.gsm}GSM • {r.size}cm • BF {r.bf}
+                              {r.quality} • {r.gsm}GSM • {r.size}in • BF {r.bf}
                             </span>
                           </div>
                           <div className="text-[11px] text-gray-400 flex items-center gap-2">
@@ -942,7 +942,7 @@ export default function ComposeMessagePage() {
                 />
               </div>
               <div>
-                <label className={labelClass}>Correct Size (cm)</label>
+                <label className={labelClass}>Correct Size (in)</label>
                 <input
                   type="number"
                   step="any"

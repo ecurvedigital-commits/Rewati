@@ -122,7 +122,7 @@ export const MasterCodeDetailsModal = ({ isOpen = true, masterCode, onClose }) =
             <div className="bg-white dark:bg-slate-800 p-3 rounded-xl border border-slate-200 dark:border-slate-700">
               <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Size / Width</p>
               <p className="font-bold text-slate-900 dark:text-white text-sm mt-0.5 font-mono">
-                {masterCode.size ? `${masterCode.size} cm` : 'Flexible'}
+                {masterCode.size ? `${masterCode.size} in` : 'Flexible'}
               </p>
             </div>
           </div>
@@ -222,7 +222,7 @@ export const MasterCodeDetailsModal = ({ isOpen = true, masterCode, onClose }) =
                           </td>
                           <td className="px-4 py-3 font-medium">
                             <span className="font-bold text-slate-800 dark:text-slate-200">{reel.quality}</span>
-                            <span className="text-slate-400 ml-1">({reel.gsm} GSM · {reel.bf} BF · {reel.size} cm)</span>
+                            <span className="text-slate-400 ml-1">({reel.gsm} GSM · {reel.bf} BF · {reel.size} in)</span>
                           </td>
                           {/* <td className="px-4 py-3">{reel.supplier_name || 'N/A'}</td> */}
                           <td className="px-4 py-3 text-right font-bold text-slate-900 dark:text-white font-mono">

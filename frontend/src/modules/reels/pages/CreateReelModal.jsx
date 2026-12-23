@@ -202,7 +202,7 @@ export const CreateReelModal = ({ isOpen = true, onClose, onSuccess }) => {
                   mc.quality ? `Quality: ${mc.quality}` : null,
                   mc.bf ? `BF: ${mc.bf}` : null,
                   mc.gsm ? `GSM: ${mc.gsm}` : null,
-                  mc.size ? `Size: ${mc.size} cm` : null,
+                  mc.size ? `Size: ${mc.size} in` : null,
                 ].filter(Boolean).join(', ');
                 return (
                   <option key={mc.master_code_id || mc.id} value={mc.master_code_id || mc.id}>
@@ -329,13 +329,13 @@ export const CreateReelModal = ({ isOpen = true, onClose, onSuccess }) => {
             </div>
 
             <div>
-              <label className={labelClass}>Size / Width (cm)</label>
+              <label className={labelClass}>Size / Width (in)</label>
               <input
                 type="number"
                 step="any"
                 min="0.01"
                 className={inputClass}
-                placeholder="e.g. 100, 105.5, 120"
+                placeholder="e.g. 36, 40.5, 48"
                 value={formData.size}
                 onChange={(e) => setFormData({ ...formData, size: e.target.value })}
               />
@@ -372,7 +372,7 @@ export const CreateReelModal = ({ isOpen = true, onClose, onSuccess }) => {
                 Technical Master Key (System Derived Spec)
               </label>
               <p className="text-xs text-gray-600 mt-0.5">
-                Auto-calculated from Quality ({formData.quality}) + GSM ({formData.gsm}) + BF ({formData.bf}) + Size ({formData.size} cm). Read-only.
+                Auto-calculated from Quality ({formData.quality}) + GSM ({formData.gsm}) + BF ({formData.bf}) + Size ({formData.size} in). Read-only.
               </p>
             </div>
             <div className="px-4 py-2 bg-brand-blue text-white rounded-xl font-mono font-bold text-sm tracking-wide shadow-xs shrink-0 border border-brand-blue-dark">

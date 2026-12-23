@@ -246,7 +246,7 @@ export const ReelDetailPage = () => {
           {reel.mill_name && <SpecRow label="Mill Name" value={reel.mill_name} />}
           <SpecRow label="Bursting Factor (BF)" value={reel.bf} />
           <SpecRow label="GSM" value={reel.gsm} />
-          <SpecRow label="Size / Width" value={`${reel.size} cm`} />
+          <SpecRow label="Size / Width" value={`${reel.size} in`} />
           <SpecRow label="Rate / KG" value={reel.rate_per_kg ? `₹${reel.rate_per_kg}/kg` : 'N/A'} />
         </div>
 

@@ -225,7 +225,7 @@ export const MasterCorrectionModal = ({ isOpen = true, reel, onClose, onSuccess 
                   mc.quality ? `Quality: ${mc.quality}` : null,
                   mc.bf ? `BF: ${mc.bf}` : null,
                   mc.gsm ? `GSM: ${mc.gsm}` : null,
-                  mc.size ? `Size: ${mc.size} cm` : null,
+                  mc.size ? `Size: ${mc.size} in` : null,
                 ].filter(Boolean).join(', ');
                 return (
                   <option key={mc.master_code_id || mc.id} value={mc.master_code_id || mc.id}>
@@ -275,7 +275,7 @@ export const MasterCorrectionModal = ({ isOpen = true, reel, onClose, onSuccess 
               <input required type="number" min="1" className={inputClass} value={formData.gsm} onChange={(e) => setFormData({ ...formData, gsm: e.target.value })} />
             </div>
             <div>
-              <label className={labelClass}>Size / Width</label>
+              <label className={labelClass}>Size / Width (in)</label>
               <input required type="number" min="0.01" step="any" className={inputClass} value={formData.size} onChange={(e) => setFormData({ ...formData, size: e.target.value })} />
             </div>
             <div>

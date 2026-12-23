@@ -331,7 +331,7 @@ export default function NotificationDetailPage() {
 
                           {r.quality && (
                             <span className="text-xs px-2 py-0.5 bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-600 rounded font-semibold">
-                              {r.quality} • {r.gsm ? `${r.gsm} GSM` : ''} • {r.size ? `${r.size} cm` : ''} • {r.bf ? `BF ${r.bf}` : ''}
+                              {r.quality} • {r.gsm ? `${r.gsm} GSM` : ''} • {r.size ? `${r.size} in` : ''} • {r.bf ? `BF ${r.bf}` : ''}
                             </span>
                           )}
                         </div>
@@ -400,7 +400,7 @@ export default function NotificationDetailPage() {
                     <li>Reel No: <strong>#{corrDetails.current_snapshot?.reel_no || corrDetails.reel_no}</strong></li>
                     <li>Master Code: <strong>{corrDetails.current_snapshot?.master_code || 'None'}</strong></li>
                     <li>Quality: <strong>{corrDetails.current_snapshot?.quality || 'N/A'}</strong></li>
-                    <li>GSM / BF / Size: <strong>{corrDetails.current_snapshot?.gsm} GSM / BF {corrDetails.current_snapshot?.bf} / {corrDetails.current_snapshot?.size} cm</strong></li>
+                    <li>GSM / BF / Size: <strong>{corrDetails.current_snapshot?.gsm} GSM / BF {corrDetails.current_snapshot?.bf} / {corrDetails.current_snapshot?.size} in</strong></li>
                     <li>Current Weight: <strong>{formatWeight(corrDetails.current_snapshot?.previous_weight)}</strong></li>
                     <li>Max Weight: <strong>{formatWeight(corrDetails.current_snapshot?.max_weight)}</strong></li>
                   </ul>
@@ -429,7 +429,7 @@ export default function NotificationDetailPage() {
                       <li>Correct BF: <strong className="font-bold">BF {corrDetails.requested_changes.bf}</strong></li>
                     )}
                     {corrDetails.requested_changes?.size && (
-                      <li>Correct Size: <strong className="font-bold">{corrDetails.requested_changes.size} cm</strong></li>
+                      <li>Correct Size: <strong className="font-bold">{corrDetails.requested_changes.size} in</strong></li>
                     )}
                     <li>Category: <strong className="uppercase">{corrDetails.category?.replace(/_/g, ' ')}</strong></li>
                   </ul>

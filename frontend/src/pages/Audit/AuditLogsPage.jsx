@@ -169,7 +169,7 @@ export default function AuditLogsPage() {
         payload.quality,
         payload.gsm ? `${payload.gsm} GSM` : null,
         payload.bf ? `${payload.bf} BF` : null,
-        payload.size ? `${payload.size} cm` : null,
+        payload.size ? `${payload.size} in` : null,
       ].filter(Boolean).join(' · ');
       parts.push(`Specs: ${specs}`);
     }
@@ -566,7 +566,7 @@ export default function AuditLogsPage() {
                   <div className="p-3.5 bg-slate-50 dark:bg-slate-900/40 rounded-xl border border-slate-200/60 dark:border-slate-700/60 space-y-1">
                     <span className="text-xs text-slate-500 uppercase font-semibold block">Specifications</span>
                     <span className="font-medium text-slate-800 dark:text-slate-200 text-xs">
-                      {selectedAudit.reel_specs.quality} ({selectedAudit.reel_specs.gsm} GSM · {selectedAudit.reel_specs.bf} BF · {selectedAudit.reel_specs.size} cm)
+                      {selectedAudit.reel_specs.quality} ({selectedAudit.reel_specs.gsm} GSM · {selectedAudit.reel_specs.bf} BF · {selectedAudit.reel_specs.size} in)
                     </span>
                   </div>
                 )}

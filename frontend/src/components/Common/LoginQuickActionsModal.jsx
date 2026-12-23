@@ -274,7 +274,7 @@ export default function LoginQuickActionsModal({ isOpen, onClose }) {
                               </span>
                             </div>
                             <p className="text-xs text-gray-500">
-                              {reel.quality} · {reel.gsm} GSM · {reel.bf} BF · {reel.size} cm {/* | Supplier: <strong className="text-gray-700">{reel.supplier_name || 'N/A'}</strong> */}
+                              {reel.quality} · {reel.gsm} GSM · {reel.bf} BF · {reel.size} in {/* | Supplier: <strong className="text-gray-700">{reel.supplier_name || 'N/A'}</strong> */}
                             </p>
                           </div>
                           <div className="text-right">

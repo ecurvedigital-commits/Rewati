@@ -567,7 +567,7 @@ export default function ComposeMessageModal({
                       </span>
                     )}
                     <span className="text-xs px-2 py-0.5 bg-gray-100 dark:bg-slate-800 rounded-lg font-semibold text-gray-700 dark:text-gray-300">
-                      {attachedReel.quality || 'VK'} • {attachedReel.gsm}GSM • {attachedReel.size}cm • BF {attachedReel.bf}
+                      {attachedReel.quality || 'VK'} • {attachedReel.gsm}GSM • {attachedReel.size}in • BF {attachedReel.bf}
                     </span>
                   </div>
                   <div className="text-[11px] text-gray-500 flex items-center gap-3 flex-wrap">
@@ -653,7 +653,7 @@ export default function ComposeMessageModal({
                                   </span>
                                 )}
                                 <span className="text-[11px] text-gray-600 dark:text-gray-400 font-medium">
-                                  {r.quality} • {r.gsm}GSM • {r.size}cm • BF {r.bf}
+                                  {r.quality} • {r.gsm}GSM • {r.size}in • BF {r.bf}
                                 </span>
                               </div>
                               <div className="text-[11px] text-gray-500 flex items-center gap-2">
@@ -702,7 +702,7 @@ export default function ComposeMessageModal({
                                   </span>
                                 )}
                                 <span className="text-[11px] text-gray-500">
-                                  {r.quality} • {r.gsm}GSM • {r.size}cm • BF {r.bf}
+                                  {r.quality} • {r.gsm}GSM • {r.size}in • BF {r.bf}
                                 </span>
                               </div>
                               <div className="text-[10px] text-gray-400 flex items-center gap-2">
@@ -827,7 +827,7 @@ export default function ComposeMessageModal({
                   />
                 </div>
                 <div>
-                  <label className={labelClass}>Correct Size (cm)</label>
+                  <label className={labelClass}>Correct Size (in)</label>
                   <input
                     type="number"
                     step="any"
